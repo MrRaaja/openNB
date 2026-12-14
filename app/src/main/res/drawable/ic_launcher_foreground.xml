@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- openNB icon: a crescent moon with a quill and its ink line. Original artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E6ECF8"
+        android:pathData="M49.75,30 A22,22 0 1,0 69.29,62.57 A19,19 0 0,1 49.75,30 Z" />
+    <path android:fillColor="#C9D3E6"
+        android:pathData="M84,22 C72,27 63,41 59.5,58.5 C69,48 79.5,36 84,22 Z" />
+    <path android:strokeColor="#0B1020" android:strokeWidth="0.9"
+        android:pathData="M83,24 C76,33 67,45 60.5,57" />
+    <path android:strokeColor="#8FA6D8" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M59.5,58.5 C57,66 51,72.5 41,74.5" />
+</vector>
